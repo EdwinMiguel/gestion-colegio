@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reportes y Exportación</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "primary-dark": "#0f5bb8",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2533",
+                        "border-light": "#cfd9e7",
+                        "border-dark": "#2d3a4d",
+                        "text-main-light": "#0d131b",
+                        "text-main-dark": "#e2e8f0",
+                        "text-secondary-light": "#4c6c9a",
+                        "text-secondary-dark": "#94a3b8",
+                        "success": "#07883b",
+                        "danger": "#e11d48",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-text-main-light dark:text-text-main-dark flex flex-col font-display">
+<!-- Header Section -->
+<header class="w-full bg-surface-light dark:bg-surface-dark border-b border-border-light dark:border-border-dark px-4 sm:px-6 lg:px-8 py-6">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div>
+<h1 class="text-3xl font-black tracking-tight text-text-main-light dark:text-text-main-dark">Reportes y Exportación</h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark mt-1 text-sm font-medium">Gestión Administrativa - Ciclo Escolar 2023-2024</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-text-secondary-light dark:text-text-secondary-dark bg-background-light dark:bg-background-dark px-3 py-1.5 rounded-lg border border-border-light dark:border-border-dark">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Hoy: 24 Oct, 2023</span>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow p-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-7xl mx-auto space-y-8">
+<!-- SECTION 1: REPORTES DE INGRESOS -->
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-light dark:border-border-dark shadow-sm overflow-hidden">
+<div class="p-6 border-b border-border-light dark:border-border-dark flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-green-100 dark:bg-green-900/30 rounded-lg text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h2 class="text-xl font-bold text-text-main-light dark:text-text-main-dark">Reporte de Ingresos</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Colegiaturas, inscripciones y ventas uniformes</p>
+</div>
+</div>
+<!-- Quick Stats Pill -->
+<div class="flex items-center gap-3 bg-background-light dark:bg-background-dark px-4 py-2 rounded-lg border border-border-light dark:border-border-dark">
+<div class="text-xs font-semibold text-text-secondary-light dark:text-text-secondary-dark uppercase tracking-wider">Total (30 días)</div>
+<div class="text-lg font-bold text-text-main-light dark:text-text-main-dark">s/ 45,200.00</div>
+<div class="text-xs font-medium text-success bg-green-100 dark:bg-green-900/30 px-1.5 py-0.5 rounded flex items-center">
+<span class="material-symbols-outlined text-[14px] mr-0.5">trending_up</span> 5.2%
+                        </div>
+</div>
+</div>
+<div class="p-6">
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Left Column: Controls & Actions -->
+<div class="w-full lg:w-1/3 flex flex-col gap-6">
+<div class="bg-background-light dark:bg-background-dark p-5 rounded-xl border border-border-light dark:border-border-dark">
+<h3 class="font-semibold mb-4 text-sm uppercase tracking-wider text-text-secondary-light dark:text-text-secondary-dark">Rango de Fechas</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-1">
+<label class="block text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1">Desde</label>
+<div class="relative">
+<input class="block w-full rounded-lg border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-main-light dark:text-text-main-dark text-sm focus:border-primary focus:ring-primary h-10" type="date" value="2023-10-01"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1">Hasta</label>
+<div class="relative">
+<input class="block w-full rounded-lg border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-main-light dark:text-text-main-dark text-sm focus:border-primary focus:ring-primary h-10" type="date" value="2023-10-24"/>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full flex items-center justify-center gap-3 bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-6 rounded-lg transition-colors shadow-sm group">
+<span class="material-symbols-outlined">table_view</span>
+<span>Exportar a Excel</span>
+</button>
+<button class="w-full flex items-center justify-center gap-3 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark hover:bg-background-light dark:hover:bg-background-dark text-text-main-light dark:text-text-main-dark font-medium py-3 px-6 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-red-500">picture_as_pdf</span>
+<span>Descargar PDF</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Preview Table -->
+<div class="w-full lg:w-2/3 flex flex-col">
+<div class="flex justify-between items-end mb-3">
+<h3 class="font-semibold text-text-main-light dark:text-text-main-dark">Vista Previa (Últimos 5 registros)</h3>
+<a class="text-sm text-primary hover:text-primary-dark font-medium flex items-center gap-1" href="#">
+                                    Ver todos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="overflow-hidden rounded-lg border border-border-light dark:border-border-dark">
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-left">
+<thead class="bg-background-light dark:bg-background-dark border-b border-border-light dark:border-border-dark text-xs uppercase text-text-secondary-light dark:text-text-secondary-dark font-semibold">
+<tr>
+<th class="px-4 py-3">Fecha</th>
+<th class="px-4 py-3">Alumno</th>
+<th class="px-4 py-3">Concepto</th>
+<th class="px-4 py-3 text-right">Monto</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark bg-surface-light dark:bg-surface-dark">
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">24/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Juan Pérez</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Colegiatura Nov</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 3,500</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">23/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Ana López</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Inscripción Taller</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 500</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">22/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Carlos Ruiz</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Colegiatura Nov</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 3,500</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">21/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Sofía Díaz</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Uniforme Deportivo</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 1,200</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">20/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Miguel Ángel</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Libros de Texto</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 850</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: REPORTES DE EGRESOS -->
+<section class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-light dark:border-border-dark shadow-sm overflow-hidden">
+<div class="p-6 border-b border-border-light dark:border-border-dark flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-red-100 dark:bg-red-900/30 rounded-lg text-red-600 dark:text-red-400">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div>
+<h2 class="text-xl font-bold text-text-main-light dark:text-text-main-dark">Reporte de Egresos</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">Pago a proveedores, servicios y nómina</p>
+</div>
+</div>
+<!-- Quick Stats Pill -->
+<div class="flex items-center gap-3 bg-background-light dark:bg-background-dark px-4 py-2 rounded-lg border border-border-light dark:border-border-dark">
+<div class="text-xs font-semibold text-text-secondary-light dark:text-text-secondary-dark uppercase tracking-wider">Total (30 días)</div>
+<div class="text-lg font-bold text-text-main-light dark:text-text-main-dark">s/ 12,850.00</div>
+<div class="text-xs font-medium text-text-secondary-light bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded flex items-center">
+<span class="material-symbols-outlined text-[14px] mr-0.5">remove</span> 0.0%
+                        </div>
+</div>
+</div>
+<div class="p-6">
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Left Column: Controls & Actions -->
+<div class="w-full lg:w-1/3 flex flex-col gap-6">
+<div class="bg-background-light dark:bg-background-dark p-5 rounded-xl border border-border-light dark:border-border-dark">
+<h3 class="font-semibold mb-4 text-sm uppercase tracking-wider text-text-secondary-light dark:text-text-secondary-dark">Rango de Fechas</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-1">
+<label class="block text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1">Desde</label>
+<div class="relative">
+<input class="block w-full rounded-lg border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-main-light dark:text-text-main-dark text-sm focus:border-primary focus:ring-primary h-10" type="date" value="2023-10-01"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark mb-1">Hasta</label>
+<div class="relative">
+<input class="block w-full rounded-lg border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-main-light dark:text-text-main-dark text-sm focus:border-primary focus:ring-primary h-10" type="date" value="2023-10-24"/>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full flex items-center justify-center gap-3 bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-6 rounded-lg transition-colors shadow-sm group">
+<span class="material-symbols-outlined">table_view</span>
+<span>Exportar a Excel</span>
+</button>
+<button class="w-full flex items-center justify-center gap-3 bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark hover:bg-background-light dark:hover:bg-background-dark text-text-main-light dark:text-text-main-dark font-medium py-3 px-6 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-red-500">picture_as_pdf</span>
+<span>Descargar PDF</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Preview Table -->
+<div class="w-full lg:w-2/3 flex flex-col">
+<div class="flex justify-between items-end mb-3">
+<h3 class="font-semibold text-text-main-light dark:text-text-main-dark">Vista Previa (Últimos 5 registros)</h3>
+<a class="text-sm text-primary hover:text-primary-dark font-medium flex items-center gap-1" href="#">
+                                    Ver todos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="overflow-hidden rounded-lg border border-border-light dark:border-border-dark">
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-left">
+<thead class="bg-background-light dark:bg-background-dark border-b border-border-light dark:border-border-dark text-xs uppercase text-text-secondary-light dark:text-text-secondary-dark font-semibold">
+<tr>
+<th class="px-4 py-3">Fecha</th>
+<th class="px-4 py-3">Categoría</th>
+<th class="px-4 py-3">Detalle</th>
+<th class="px-4 py-3 text-right">Monto</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark bg-surface-light dark:bg-surface-dark">
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">24/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Servicios</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">CFE (Luz) - Octubre</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 4,500</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">23/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Mantenimiento</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Pintura Salones A/B</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 1,250</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">21/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Suministros</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Papelería Oficina</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 680</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">18/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Nómina</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Pago Guardia Seguridad</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 2,400</td>
+</tr>
+<tr class="hover:bg-background-light dark:hover:bg-background-dark/50 transition-colors">
+<td class="px-4 py-3 font-medium text-text-secondary-light dark:text-text-secondary-dark">15/10/2023</td>
+<td class="px-4 py-3 font-medium text-text-main-light dark:text-text-main-dark">Eventos</td>
+<td class="px-4 py-3 text-text-secondary-light dark:text-text-secondary-dark">Decoración Día de Muertos</td>
+<td class="px-4 py-3 text-right font-semibold text-text-main-light dark:text-text-main-dark">s/ 4,020</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

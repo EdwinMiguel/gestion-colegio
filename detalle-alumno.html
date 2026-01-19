@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalle del Alumno - SchoolAdmin</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#136dec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101822",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d131b] dark:text-white font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7ecf3] dark:border-b-gray-700 bg-white dark:bg-[#1a2634] px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#0d131b] dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined">school</span>
+</div>
+<h2 class="text-[#0d131b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">SchoolAdmin</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-[#0d131b] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Alumnos</a>
+<a class="text-[#4c6c9a] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Pagos</a>
+<a class="text-[#4c6c9a] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Reportes</a>
+<a class="text-[#4c6c9a] dark:text-gray-400 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Configuración</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#4c6c9a] dark:text-gray-400 flex border-none bg-[#e7ecf3] dark:bg-gray-800 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d131b] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#e7ecf3] dark:bg-gray-800 focus:border-none h-full placeholder:text-[#4c6c9a] dark:placeholder:text-gray-500 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Buscar alumno..." value=""/>
+</div>
+</label>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 bg-gray-200" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzj1tpdg3tfS-lx2dNPWyOapMxfyoQIjeZad4VSxvRobBgkReZxNhTUhLDlA2aR0_6hFFgKh9oCtIKTBmh_Wn30MlMGqiV_-pU-0GCERNOlPoo0XDmSuCIcvoWdrOEYsEMAsNT90r6EeaW8kNVb3bUJ74C-s-iAWv0VU0lX9kdraeLVSmDp6kIU8dgSb2uDH6TGdUYiJ2eSlsnx0YUEgeuxlnBWYjDTN1q32FT3dfVier9TJjvRGLOfhvdB0Dkz7S_qyWBPQ-7Bsk");'></div>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col px-4 md:px-10 lg:px-20 xl:px-40 py-8">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1 w-full mx-auto gap-6">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 px-0">
+<a class="text-[#4c6c9a] dark:text-gray-400 text-sm font-medium leading-normal hover:underline" href="#">Alumnos</a>
+<span class="text-[#4c6c9a] dark:text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium leading-normal">Detalle del Alumno</span>
+</div>
+<!-- Page Heading & Actions -->
+<div class="flex flex-wrap justify-between items-end gap-4 border-b border-gray-200 dark:border-gray-700 pb-6">
+<div class="flex flex-col gap-1">
+<h1 class="text-[#0d131b] dark:text-white text-3xl font-bold leading-tight tracking-tight">Juan Pérez García</h1>
+<p class="text-[#4c6c9a] dark:text-gray-400 text-sm font-normal">Matrícula: <span class="font-mono text-[#0d131b] dark:text-gray-200 font-medium">2023-A12</span></p>
+</div>
+<button class="flex items-center gap-2 cursor-pointer justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-blue-600 transition-colors text-white text-sm font-bold leading-normal shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add_card</span>
+<span class="truncate">Registrar Pago</span>
+</button>
+</div>
+<!-- Main Content Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Datos Básicos (Static) -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<section class="bg-white dark:bg-[#1a2634] rounded-lg border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm">
+<div class="px-5 py-4 border-b border-gray-200 dark:border-gray-700 flex justify-between items-center bg-gray-50 dark:bg-[#233040]">
+<h3 class="text-[#0d131b] dark:text-white text-base font-bold">Datos Básicos</h3>
+<button class="text-primary text-xs font-semibold hover:underline">Editar</button>
+</div>
+<div class="p-5 flex flex-col gap-5">
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">Grado / Grupo</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium">3ro Primaria - Grupo B</span>
+</div>
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">Tutor Principal</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium">María García</span>
+</div>
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">Teléfono de Contacto</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium hover:text-primary cursor-pointer transition-colors">555-123-4567</span>
+</div>
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">Correo Electrónico</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium hover:text-primary cursor-pointer transition-colors">maria@example.com</span>
+</div>
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">Fecha de Ingreso</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium">Agosto 2023</span>
+</div>
+<!-- Data Item -->
+<div class="flex flex-col gap-1">
+<span class="text-[#64748b] dark:text-gray-400 text-xs font-medium uppercase tracking-wider">CURP</span>
+<span class="text-[#0d131b] dark:text-white text-sm font-medium font-mono">ABCD123456HDFR05</span>
+</div>
+</div>
+</section>
+<!-- Quick Notes -->
+<section class="bg-white dark:bg-[#1a2634] rounded-lg border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm">
+<div class="px-5 py-3 border-b border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-[#233040]">
+<h3 class="text-[#0d131b] dark:text-white text-sm font-bold">Notas Administrativas</h3>
+</div>
+<div class="p-5">
+<p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                        El alumno suele pagar los primeros 5 días del mes. Requiere factura a nombre de la madre.
+                    </p>
+</div>
+</section>
+</div>
+<!-- Right Column: Financials (Dynamic) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Alert Box -->
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-lg p-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">notifications_active</span>
+<h3 class="text-[#0d131b] dark:text-white text-lg font-bold">Próximo Vencimiento</h3>
+</div>
+<p class="text-[#0d131b] dark:text-gray-200 text-sm pl-7">Colegiatura Noviembre <span class="mx-2 text-gray-400">|</span> Vence: <strong>10 Nov</strong></p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-2xl font-black text-primary font-mono tracking-tight">s/ 3,500.00</span>
+<span class="text-xs text-primary font-medium bg-primary/10 px-2 py-1 rounded">Pendiente de pago</span>
+</div>
+</div>
+<!-- History Table -->
+<section class="bg-white dark:bg-[#1a2634] rounded-lg border border-gray-200 dark:border-gray-700 shadow-sm flex-1">
+<div class="px-6 py-4 border-b border-gray-200 dark:border-gray-700 flex justify-between items-center">
+<h3 class="text-[#0d131b] dark:text-white text-base font-bold">Historial de Pagos</h3>
+<div class="flex gap-2">
+<button class="flex items-center justify-center size-8 rounded hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-500">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+<button class="flex items-center justify-center size-8 rounded hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-500">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-gray-100 dark:border-gray-700">
+<th class="py-3 px-6 text-xs font-semibold uppercase tracking-wider text-[#64748b] dark:text-gray-400 w-1/3">Concepto</th>
+<th class="py-3 px-6 text-xs font-semibold uppercase tracking-wider text-[#64748b] dark:text-gray-400">Fecha Pago</th>
+<th class="py-3 px-6 text-xs font-semibold uppercase tracking-wider text-[#64748b] dark:text-gray-400">Método</th>
+<th class="py-3 px-6 text-xs font-semibold uppercase tracking-wider text-[#64748b] dark:text-gray-400 text-right">Monto</th>
+<th class="py-3 px-6 text-xs font-semibold uppercase tracking-wider text-[#64748b] dark:text-gray-400 text-center">Estado</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<!-- Row 1 -->
+<tr class="border-b border-gray-50 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="py-3 px-6 font-medium text-[#0d131b] dark:text-white">Colegiatura Octubre</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">05/10/2023</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">Transferencia</td>
+<td class="py-3 px-6 font-mono font-medium text-[#0d131b] dark:text-white text-right">s/ 3,500.00</td>
+<td class="py-3 px-6 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                          Pagado
+                        </span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-gray-50 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="py-3 px-6 font-medium text-[#0d131b] dark:text-white">Material Didáctico</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">15/09/2023</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">Efectivo</td>
+<td class="py-3 px-6 font-mono font-medium text-[#0d131b] dark:text-white text-right">s/ 850.00</td>
+<td class="py-3 px-6 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                            Pagado
+                          </span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-gray-50 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="py-3 px-6 font-medium text-[#0d131b] dark:text-white">Colegiatura Septiembre</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">03/09/2023</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">Transferencia</td>
+<td class="py-3 px-6 font-mono font-medium text-[#0d131b] dark:text-white text-right">s/ 3,500.00</td>
+<td class="py-3 px-6 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                          Pagado
+                        </span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="border-b border-gray-50 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="py-3 px-6 font-medium text-[#0d131b] dark:text-white">Seguro Anual</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">15/08/2023</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">Efectivo</td>
+<td class="py-3 px-6 font-mono font-medium text-[#0d131b] dark:text-white text-right">s/ 1,200.00</td>
+<td class="py-3 px-6 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                          Pagado
+                        </span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="border-b border-gray-50 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<td class="py-3 px-6 font-medium text-[#0d131b] dark:text-white">Inscripción</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">10/08/2023</td>
+<td class="py-3 px-6 text-gray-600 dark:text-gray-300">Transferencia</td>
+<td class="py-3 px-6 font-mono font-medium text-[#0d131b] dark:text-white text-right">s/ 5,000.00</td>
+<td class="py-3 px-6 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                          Pagado
+                        </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 border-t border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-[#1a2634] rounded-b-lg flex justify-end">
+<a class="text-sm text-primary font-semibold hover:underline flex items-center gap-1" href="#">
+                    Ver historial completo
+                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
